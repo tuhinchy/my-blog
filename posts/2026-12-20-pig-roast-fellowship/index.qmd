@@ -9,13 +9,13 @@ image: pig-roast-group.jpg
 
 I am honored to have received the **Bayer CropScience Graduate Fellowship for Agricultural and Applied Economics** from the Davis College of Agricultural Sciences & Natural Resources at Texas Tech University.
 
-Recipients were recognized at the annual Davis College Pig Roast. The college has held this tradition since 1927, and today it celebrates student achievements, recognizes scholarship and fellowship recipients, and honors the donors who make these awards possible.
+Recipients were recognized at the annual Davis College Pig Roast, held at the Lubbock Memorial Civic Center. The college has held this tradition since 1927, and today it celebrates student achievements, recognizes scholarship and fellowship recipients, and honors the donors who make these awards possible.
 
 ![The 2026 Davis College Pig Roast recognition ceremony.](pig-roast-ceremony.jpg)
 
 It was a special evening to celebrate with fellow graduate students, faculty, and supporters of the college.
 
-![With fellow graduate students at the Morris W. "Moe" Turner Banquet Hall.](pig-roast-group.jpg){width=70% fig-align="center"}
+![With scholarship and fellowship recipients at the Lubbock Memorial Civic Center.](pig-roast-group.jpg){width=70% fig-align="center"}
 
 I am grateful to Bayer CropScience for supporting graduate education in agricultural economics, and to the Department of Agricultural and Applied Economics for its continued encouragement. This fellowship motivates me to keep working on research that matters for agricultural and rural communities.
 
