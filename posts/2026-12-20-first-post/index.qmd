@@ -5,4 +5,10 @@ date: "2026-12-20"
 categories: [research, general]
 ---
 
-This is the first post on my research blog. Here I plan to share notes on my ongoing work in labor markets, agricultural policy, and rural economics, along with short write-ups on methods, data, and ideas as they develop. More to come soon.
+Welcome to Research Notes, a space where I will share my work and thinking as a PhD student in Agricultural and Applied Economics at Texas Tech University.
+
+Much of what I post here will come from my ongoing research on agricultural labor markets, including how workers, wages, and employment respond to policy and economic change in rural areas. I will also write about rural health economics, with a focus on access to care and health outcomes in underserved communities.
+
+Alongside these topics, I plan to share notes on causal inference methods, such as difference-in-differences, instrumental variables, and regression discontinuity, along with practical lessons from applying them to real data.
+
+Finally, I will post reflections from academic conferences and my experience on the economics job market. I hope these notes are useful to fellow researchers and students, and I welcome your comments and questions.
