@@ -24,6 +24,8 @@ website:
             href: big-data-ml.qmd
           - text: "Time Series Forecasting"
             href: time-series.qmd
+      - href: blog.qmd
+        text: Research Notes
       - href: about.qmd
         text: About
     right:

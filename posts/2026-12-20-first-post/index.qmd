@@ -1,0 +1,8 @@
+---
+title: "Starting My Research Blog"
+author: "Tuhinur Rahman Chowdhury"
+date: "2026-12-20"
+categories: [research, general]
+---
+
+This is the first post on my research blog. Here I plan to share notes on my ongoing work in labor markets, agricultural policy, and rural economics, along with short write-ups on methods, data, and ideas as they develop. More to come soon.
