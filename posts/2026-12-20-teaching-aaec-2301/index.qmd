@@ -1,0 +1,18 @@
+---
+title: "Teaching Agricultural Statistics at Texas Tech"
+author: "Tuhinur Rahman Chowdhury"
+date: "2026-12-20"
+categories: [teaching]
+description: "Reflections on teaching AAEC 2301 in Spring and Fall 2026."
+image: aaec2301-midterm.jpg
+---
+
+In Spring 2026 and Fall 2026, I taught **AAEC 2301: Agricultural Statistics** as a Graduate Instructor in the Department of Agricultural and Applied Economics at Texas Tech University.
+
+The course introduces undergraduates to the principles of analyzing agricultural data. Students start with organizing and summarizing data, then move through probability, sampling distributions, and the Central Limit Theorem, and finish with confidence intervals, hypothesis testing, ANOVA, chi-square tests, and regression. Throughout the semester, we use Microsoft Excel to connect statistical concepts to real agricultural and economic problems.
+
+![Students working through a midterm exam in AAEC 2301.](aaec2301-midterm.jpg)
+
+Teaching this course has been one of the most rewarding parts of my PhD. Watching students build confidence with statistical reasoning, from their first summary statistics to their first regression, has been a great experience.
+
+Course materials and my chapter-by-chapter [Statistics with Excel](../../stats-excel.qmd) lectures are available on my [Teaching](../../teaching.qmd) page.
