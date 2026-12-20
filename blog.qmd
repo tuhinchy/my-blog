@@ -1,5 +1,5 @@
 ---
-title: "Research Notes"
+title: "News & Updates"
 listing:
   contents: posts
   sort: "date desc"

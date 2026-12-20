@@ -25,7 +25,7 @@ website:
           - text: "Time Series Forecasting"
             href: time-series.qmd
       - href: blog.qmd
-        text: Research Notes
+        text: "News & Updates"
       - href: about.qmd
         text: About
     right:

@@ -5,7 +5,7 @@ date: "2026-12-20"
 categories: [research, general]
 ---
 
-Welcome to Research Notes, a space where I will share my work and thinking as a PhD student in Agricultural and Applied Economics at Texas Tech University.
+Welcome to News & Updates, a space where I will share my work and thinking as a PhD student in Agricultural and Applied Economics at Texas Tech University.
 
 Much of what I post here will come from my ongoing research on agricultural labor markets, including how workers, wages, and employment respond to policy and economic change in rural areas. I will also write about rural health economics, with a focus on access to care and health outcomes in underserved communities.
 
